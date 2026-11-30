@@ -1,0 +1,29 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix scr: <https://scrinium.example.org/ontologia#> .
+@prefix res: <https://scrinium.example.org/id/> .
+
+res:TXT-0005 a lrmoo:F2_Expression ;
+    rdfs:label "Gerusalemme liberata, canto I, ottava 1"@it ;
+    crm:P1_is_identified_by res:TXT-0005-id ;
+    crm:P102_has_title res:TXT-0005-titolo ;
+    crm:P2_has_type res:tipo-poema,
+        res:forma-ottava-rima ;
+    lrmoo:R17i_was_created_by res:TXT-0005-creazione ;
+    crm:P129_is_about res:soggetto-crociata,
+        res:soggetto-guerra,
+        res:soggetto-fede ;
+    crm:P104_is_subject_to res:diritto-pubblico-dominio ;
+    crm:P3_has_note "Protasi del poema dedicato alla prima crociata e a Goffredo di Buglione."@it ;
+    crm:P72_has_language <http://id.loc.gov/vocabulary/iso639-2/ita> ;
+    crm:P190_has_symbolic_content "Canto l'arme pietose e 'l capitano\nche 'l gran sepolcro liberò di Cristo.\nMolto egli oprò co 'l senno e con la mano,\nmolto soffrì nel glorioso acquisto;\ne in van l'Inferno vi s'oppose, e in vano\ns'armò d'Asia e di Libia il popol misto.\nIl Ciel gli diè favore, e sotto a i santi\nsegni ridusse i suoi compagni erranti."@it ;
+    scr:stessoContesto res:OGG-0005 .
+
+    res:attore-torquato-tasso a crm:E21_Person ;
+    rdfs:label "Torquato Tasso"@it .
+    owl:sameas <http://viaf.org/viaf/4936996>
